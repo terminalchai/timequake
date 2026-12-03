@@ -1,0 +1,21 @@
+{
+  "enabled": true,
+  "name": "Run TimeQuake tests on save",
+  "description": "Runs the full Vitest suite (single run, non-zero exit on failure) whenever a source, script, or test file is saved.",
+  "version": "1",
+  "when": {
+    "type": "fileEdited",
+    "patterns": [
+      "src/**/*.ts",
+      "src/**/*.css",
+      "src/data/*.json",
+      "scripts/**/*.ts",
+      "scripts/*.json",
+      "test/**/*.ts"
+    ]
+  },
+  "then": {
+    "type": "runCommand",
+    "command": "npm run test"
+  }
+}

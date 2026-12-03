@@ -1,0 +1,32 @@
+{
+  "name": "timequake",
+  "version": "1.0.0",
+  "description": "See which appointments move when the IANA tz database is upgraded from 2026a to 2026b.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "data:fetch": "pip download tzdata==2026.1 tzdata==2026.2 --no-deps --only-binary=:all: -d vendor/tzdata",
+    "data:build": "tsx scripts/build-data.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@fontsource-variable/bricolage-grotesque": "^5.3.0",
+    "@fontsource-variable/hanken-grotesk": "^5.3.0",
+    "@types/node": "^26.6.11",
+    "axe-core": "^4.14.1",
+    "fast-check": "^4.11.0",
+    "fflate": "^0.8.3",
+    "jsdom": "^31.0.1",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vite": "^7.3.8",
+    "vitest": "^5.1.2"
+  },
+  "private": true,
+  "type": "module"
+}
