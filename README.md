@@ -210,4 +210,4 @@ Build and setup scripts write only inside the project directory, apart from npm 
 
 ## License
 
-The TimeQuake code is MIT licensed (see `LICENSE`). The bundled fonts are under the SIL OFL 1.1 (see Fonts). The time zone data comes from the IANA tz database, which is in the public domain, as redistributed by the Python `tzdata` package (Apache-2.0). See `LICENSE` for details.
+The TimeQuake code is MIT licensed (see `LICENSE`). The bundled fonts are under the SIL OFL 1.1 (see Fonts). The time zone data comes from the IANA tz database, which is in the public domain, as redistributed by the Python `tzdata` package (Apache-2.0). See `NOTICE` for details.

@@ -19,13 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
--------------------------------------------------------------------------------
-Third-party data
-
-vendor/tzdata/*.whl and the derived src/data/dataset-*.json contain data from
-the IANA Time Zone Database (https://www.iana.org/time-zones), which is in the
-public domain. The wheels are the Python "tzdata" package
-(https://github.com/python/tzdata), distributed under the Apache License 2.0;
-its license text is included inside each wheel under
-tzdata-<version>.dist-info/licenses/.
